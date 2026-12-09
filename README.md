@@ -33,3 +33,15 @@ note: if you ran the setup bat you can skip to step 8
 
 One branch per ticket (`feat/DATA-<n>-short-slug`), Conventional Commits carrying the ticket key, a pull request with
 self-review, and `main` protected. Secrets never go in this repository: pre-commit scans every commit.
+
+
+## Pre-commit hooks
+This repo runs gitleaks (secrets), ruff (Python lint/format) and sqlfluff (SQL lint) on every commit.
+
+See How to run, steps 3, 7 and 8
+
+Don't bypass with `--no-verify` : a secret that reaches GitHub is a security incident, even in a private repo (Mei Tanaka's standard).
+
+The hooks will also run in CI (P1.S5).
+
+Note: sqlfluff dialect is provisional until the platform decision (P1.S2.T1).
