@@ -31,7 +31,7 @@ note: if you ran the setup bat you can skip to step 8
 
 ## How work happens
 
-One branch per ticket (`<type>//DATA-<n>-short-slug`), Conventional Commits carrying the ticket key, a pull request with
+One branch per ticket (`<type>/DATA-<n>-short-slug`), Conventional Commits carrying the ticket key, a pull request with
 self-review, and `main` protected. Secrets never go in this repository: pre-commit scans every commit.
 
 
@@ -48,3 +48,7 @@ Note: sqlfluff dialect is provisional until the platform decision (P1.S2.T1).
 
 
 See [CONTRIBUTING.md](CONTRIBUTING.md) for branch, commit and release rules.
+
+
+## Architecture decisions
+Significant design decisions are recorded as ADRs. See the [ADR index](docs/adr/README.md) for the list, status definitions and how to add one.
