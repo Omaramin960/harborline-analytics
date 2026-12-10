@@ -31,7 +31,7 @@ note: if you ran the setup bat you can skip to step 8
 
 ## How work happens
 
-One branch per ticket (`feat/DATA-<n>-short-slug`), Conventional Commits carrying the ticket key, a pull request with
+One branch per ticket (`<type>//DATA-<n>-short-slug`), Conventional Commits carrying the ticket key, a pull request with
 self-review, and `main` protected. Secrets never go in this repository: pre-commit scans every commit.
 
 
@@ -45,3 +45,6 @@ Don't bypass with `--no-verify` : a secret that reaches GitHub is a security inc
 The hooks will also run in CI (P1.S5).
 
 Note: sqlfluff dialect is provisional until the platform decision (P1.S2.T1).
+
+
+See [CONTRIBUTING.md](CONTRIBUTING.md) for branch, commit and release rules.
